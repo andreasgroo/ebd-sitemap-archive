@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/rezepte/orangenzungen</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-10T06:30:00+01:00</news:publication_date>
+        <news:title>Orangenzungen</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/magazin/von-butterbier-bis-kuerbispastete-3-magische-harry-potter-rezepte-di-13345</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-09T07:00:00+01:00</news:publication_date>
+        <news:title>Von Butterbier bis Kürbispastete: Mit diesen 3 Harry-Potter-Rezepten wird Weihnachten magisch</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/kuerbiskernkipferl</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-09T06:30:00+01:00</news:publication_date>
+        <news:title>Kürbiskernkipferl</news:title>
+                    </news:news>
+</url>
+
+</urlset>
