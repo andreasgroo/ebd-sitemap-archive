@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/rezepte/marzipan-himbeer-plaetzchen</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-14T06:30:00+01:00</news:publication_date>
+        <news:title>Marzipan-Himbeer-Plätzchen</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/schoko-tannenzapfen</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-13T06:32:00+01:00</news:publication_date>
+        <news:title>Schoko-Tannenzapfen</news:title>
+                    </news:news>
+</url>
+
+</urlset>
