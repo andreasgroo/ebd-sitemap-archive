@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/rezepte/marzipanlikoer</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-17T06:30:00+01:00</news:publication_date>
+        <news:title>Marzipanlikör</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/magazin/so-schmeckt-weihnachten-3-maronen-rezepte-zum-beeindrucken-und-geniessen-di-13645</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-16T07:00:00+01:00</news:publication_date>
+        <news:title>So schmeckt Weihnachten: 3 Maronen-Rezepte zum Beeindrucken und Genießen</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/lebkucheneis</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-16T06:34:00+01:00</news:publication_date>
+        <news:title>Lebkucheneis</news:title>
+                    </news:news>
+</url>
+
+</urlset>
