@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/magazin/so-gelingen-vanillekipferl-alles-haengt-von-diesem-kleinen-detail-ab-di-13717</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-18T07:00:00+01:00</news:publication_date>
+        <news:title>So gelingen zarte, festliche Vanillekipferl perfekt: Alles hängt von diesem kleinen Detail ab</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/kokosmakronen-ohne-zucker</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-18T06:13:02+01:00</news:publication_date>
+        <news:title>Kokosmakronen ohne Zucker</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/marzipanlikoer</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-17T06:30:00+01:00</news:publication_date>
+        <news:title>Marzipanlikör</news:title>
+                    </news:news>
+</url>
+
+</urlset>
