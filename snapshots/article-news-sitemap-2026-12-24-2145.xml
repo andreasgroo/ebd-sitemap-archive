@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/rezepte/zimtparfait</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-24T06:06:46+01:00</news:publication_date>
+        <news:title>Zimtparfait</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/magazin/blitzrezept-fuer-weihnachten-diese-blaetterteig-tannenbaeume-sind-in-5-minuten-fertig-di-13825</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-23T07:00:00+01:00</news:publication_date>
+        <news:title>Blitzrezept für Weihnachten: Diese Blätterteig-Tannenbäume sind in 5 Minuten fertig</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/spekulatius-tiramisu-mit-kirschen</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-23T06:30:00+01:00</news:publication_date>
+        <news:title>Spekulatius-Tiramisu mit Kirschen</news:title>
+                    </news:news>
+</url>
+
+</urlset>
