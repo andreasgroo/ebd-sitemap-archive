@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/magazin/kuchen-vom-fest-uebrig-daraus-werden-die-besten-rumkugeln-di-13828</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-25T07:00:00+01:00</news:publication_date>
+        <news:title>Kuchen vom Fest übrig? Daraus werden die besten Rumkugeln</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/schokoladenbrot</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-25T06:30:00+01:00</news:publication_date>
+        <news:title>Schokoladenbrot</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/zimtparfait</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-24T06:06:46+01:00</news:publication_date>
+        <news:title>Zimtparfait</news:title>
+                    </news:news>
+</url>
+
+</urlset>
