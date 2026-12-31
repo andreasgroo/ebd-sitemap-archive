@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/rezepte/tonkabohnen-panna-cotta</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-31T06:26:02+01:00</news:publication_date>
+        <news:title>Tonkabohnen-Panna-Cotta</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/magazin/selbst-gemachte-glueckskekse-mit-geheimer-botschaft-zu-silvester-di-13837</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-30T07:00:00+01:00</news:publication_date>
+        <news:title>Selbst gemachte Glückskekse mit geheimer Botschaft: das perfekte Last-Minute-Gastgeschenk zu Silvester</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/jelly-shots</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-30T06:17:53+01:00</news:publication_date>
+        <news:title>Jelly Shots</news:title>
+                    </news:news>
+</url>
+
+</urlset>
