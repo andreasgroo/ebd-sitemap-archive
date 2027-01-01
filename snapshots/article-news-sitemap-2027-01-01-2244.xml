@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://www.einfachbacken.de/magazin/mit-glueck-ins-neue-jahr-3-suesse-hefeteig-rezepte-fuer-den-1-januar-di-13840</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2027-01-01T07:00:00+01:00</news:publication_date>
+        <news:title>Mit Glück ins neue Jahr: 3 süße Hefeteig-Rezepte für den 1. Januar</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/protein-bagels</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2027-01-01T06:13:39+01:00</news:publication_date>
+        <news:title>Protein-Bagels</news:title>
+                    </news:news>
+</url>
+<url>
+    <loc>https://www.einfachbacken.de/rezepte/tonkabohnen-panna-cotta</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Einfach Backen</news:name>
+            <news:language>de</news:language>
+        </news:publication>
+                        <news:publication_date>2026-12-31T06:26:02+01:00</news:publication_date>
+        <news:title>Tonkabohnen-Panna-Cotta</news:title>
+                    </news:news>
+</url>
+
+</urlset>
